@@ -1,7 +1,7 @@
-# Wadi.pk — Brand & Website Design Plan
+# Wadi.pk — Brand & Design Plan
 
-**Document type:** Design guide / working plan  
-**Status:** Proposed direction; not a locked brand system  
+**Document type:** Brand & design guide  
+**Status:** Working direction; scroll-loop copy locked (Frames 2–6)  
 **Primary domain:** `wadi.pk`  
 **Example publications:** `tekken.wadi.pk` — Tekken ki Wadi; `mobile.wadi.pk` — Mobile ki Wadi
 
@@ -9,15 +9,11 @@
 
 ## 1. Purpose of this document
 
-This document is the design guide for Wadi.pk and the specialised publications that live under it. It translates the project's purpose and the Chukar-inspired brand direction into practical decisions for visual identity, interface design, information architecture, reusable components, content presentation, and the Figma workflow.
-
-It is intended to help you make the design yourself. It is not a finished design, a final brand specification, or an implementation brief for a developer. Treat the suggested colours, typefaces, layouts, and examples as starting points to test and refine.
-
-### How to read the recommendations
+This document is the brand and design guide for Wadi.pk and the specialised publications that live under it. It captures Wadi's purpose, Chukar-inspired identity, visual direction, editorial standards, and the Wadi.pk homepage scroll-loop storyboard and copy.
 
 - **Project context** means a detail already established in the project brief or discussion.
-- **Recommendation** means a design direction proposed in this document. It can be changed when testing reveals a better solution.
-- **Decision required** means something that should be settled before the design system is considered final.
+- **Recommendation** means a design direction proposed here, open to refinement.
+- **Decision required** means something still to be settled before the brand system is final.
 
 ## 2. Project context
 
@@ -36,15 +32,14 @@ The project brief describes two broad publication types:
 - **Type A — catalogue-only:** primarily structured information and discovery, without user-facing community features.
 - **Type B — community:** may include accounts, comments, reviews, ratings and other participation features.
 
-The network's purpose is to bring useful Pakistan-focused information together in reliable, accessible destinations. The project is intended to be made for Pakistan, by Pakistanis.
+The network's purpose is to bring useful Pakistan-focused information together in reliable, accessible destinations—made for Pakistan, by Pakistanis.
 
 ### What this means for design
 
 1. Wadi needs a recognisable parent identity.
-2. Each publication needs a clear subject identity and may need a different information architecture.
+2. Each publication needs a clear subject identity and its own structure suited to its content.
 3. Publications should feel related without being visually identical.
-4. The design must support both structured reference content and community interaction.
-5. The experience should remain useful, accessible and lightweight rather than becoming an advertising-led portal.
+4. The experience should remain useful, approachable and lightweight rather than becoming an advertising-led portal.
 
 ## 3. Brand strategy
 
@@ -52,19 +47,17 @@ The network's purpose is to bring useful Pakistan-focused information together i
 
 **Wadi is a network of destinations for useful knowledge.**
 
-The word *wadi* evokes a valley: a distinct place with its own landscape and character. This offers a natural metaphor for the network. Each publication is a destination with its own subject, while the parent brand connects all the destinations.
+The word *wadi* evokes a valley: a distinct place with its own landscape and character. Each publication is a destination with its own subject, while the parent brand connects all the destinations.
 
-The Chukar provides a complementary source of identity: a recognisable bird associated with rocky terrain and the landscapes of the region. It can lend the brand a sense of local origin and distinctiveness without requiring every publication to look like a wildlife or travel website.
+The Chukar provides a complementary source of identity: a recognisable bird associated with rocky terrain and the landscapes of the region. It lends the brand a sense of local origin and distinctiveness without requiring every publication to look like a wildlife or travel website.
 
 ### 3.2 Proposed positioning
 
 > A network of focused Pakistani digital publications that makes useful information easier to find, understand and use.
 
-This is a working positioning statement, not necessarily public-facing copy.
+*(Working positioning statement, not necessarily public-facing copy.)*
 
 ### 3.3 Proposed brand attributes
-
-Use these as a filter when making design decisions:
 
 | Attribute | What it should mean in the experience | What it should not become |
 |---|---|---|
@@ -79,34 +72,32 @@ Use these as a filter when making design decisions:
 
 ### 3.4 Brand voice
 
-The voice should be:
-
 - Clear and direct.
 - Helpful rather than promotional.
 - Confident when information is verified, transparent when it is not.
 - Friendly without overusing slang.
 - Specific instead of relying on exaggerated claims.
 
-Each publication can adjust its tone to its audience. Tekken ki Wadi may be more energetic and community-oriented; Mobile ki Wadi may be more technical and comparison-focused. Both should retain the same underlying values of clarity and credibility.
+Each publication can adjust its tone to its audience—Tekken ki Wadi more energetic and community-oriented, Mobile ki Wadi more technical and comparison-focused—while retaining clarity and credibility.
 
 ### 3.5 Possible tagline territory
 
-These are creative directions to test, not approved taglines:
+Creative directions to test (not approved taglines):
 
 - **A landscape of knowledge.**
 - **Your interests. Your destination.**
 - **A place for what matters to you.**
 - **Pakistan's network of niche knowledge.**
 
-Do not force a tagline into every header. The brand name and publication purpose should be understandable without it.
+Do not force a tagline into every header; the brand name and publication purpose should be understandable without it.
 
 ## 4. The Chukar: factual reference and design translation
 
-The logo concept is being developed separately. This section is here to help the website's visual language feel related to the Chukar without requiring you to design or redraw the logo.
+The logo concept is developed separately. This section helps the visual language feel related to the Chukar without redrawing the logo.
 
 ### 4.1 Recognisable characteristics
 
-The Chukar (*Alectoris chukar*) is a ground-dwelling partridge. It is capable of flight, but it generally prefers walking or running and can move effectively over steep, rocky terrain. Distinctive identification features include:
+The Chukar (*Alectoris chukar*) is a ground-dwelling partridge. It is capable of flight, but it generally prefers walking or running and moves effectively over steep, rocky terrain. Distinctive features include:
 
 - A red bill, red legs and red eye-ring.
 - A dark band that frames the face and surrounds the pale throat.
@@ -115,11 +106,9 @@ The Chukar (*Alectoris chukar*) is a ground-dwelling partridge. It is capable of
 - A compact body and alert posture.
 - Social groups commonly referred to as coveys.
 
-It is important not to misrepresent the bird as flightless. It can fly; flight is simply not its usual way of moving around its habitat. It is also a gamebird in the traditional hunting classification. That term describes its history as a hunted bird, not its personality or a desirable brand attribute.
+Do not misrepresent the bird as flightless, and do not make hunting or the term *gamebird* part of the brand story.
 
-### 4.2 Translate characteristics into metaphors carefully
-
-The following are design interpretations, not scientific claims about the bird's personality:
+### 4.2 Translating characteristics into metaphors
 
 | Observed characteristic | Possible brand/design meaning |
 |---|---|
@@ -132,54 +121,39 @@ The following are design interpretations, not scientific claims about the bird's
 
 ### 4.3 Visual elements worth borrowing
 
-Use these as subtle ingredients, not as a theme applied to every page:
+Use sparingly as subtle ingredients, not a heavy theme on every page:
 
-- **Flank bars:** simplified stripes or a repeated rhythm for dividers, small graphic marks or section details.
-- **Red bill and eye-ring:** a restrained red accent for active states, key highlights or small brand details.
+- **Flank bars:** simplified stripes or repeated rhythm for dividers or small graphic marks.
+- **Red bill and eye-ring:** restrained red accent for active states or key highlights.
 - **Earth-toned plumage:** warm neutrals for surfaces and supporting colours.
 - **Rocky terrain:** quiet contour-line or layered-terrain patterns for selected backgrounds.
-- **Alert posture:** a possible illustration direction for empty states or editorial moments.
-- **Covey:** the metaphor for the network of publications.
+- **Alert posture:** illustration direction for empty states or editorial moments.
+- **Covey:** metaphor for the network of publications.
 
 ### 4.4 What to avoid
 
-- Do not use camouflage textures as a general page background; they reduce clarity and can feel military.
-- Do not put a Chukar illustration on every page or every card.
+- Do not use camouflage textures as general page backgrounds.
+- Do not put a Chukar illustration on every page or card.
 - Do not make unsupported claims such as the bird being fearless, exceptionally intelligent, a natural leader, or a symbol of technological innovation.
-- Do not imply that the Chukar is a bird of prey.
-- Do not make hunting or the term *gamebird* part of the brand story.
+- Do not imply the Chukar is a bird of prey, or reference hunting.
 - Do not let mountain imagery turn Wadi into a travel brand.
 
 ### 4.5 Reference material
 
-Use clear, real photographs when studying the bird's shape and markings. Useful identification references include:
+Use clear, real photographs when studying the bird's shape and markings (not as assets to copy without usage rights):
 
 - Cornell Lab of Ornithology, *All About Birds — Chukar*: https://www.allaboutbirds.org/guide/Chukar/id
 - Audubon, *Chukar*: https://www.audubon.org/field-guide/bird/chukar
 - Animal Diversity Web, *Alectoris chukar*: https://animaldiversity.org/accounts/Alectoris_chukar/
 
-Use photographs as research references, not as assets to copy into the website without checking their usage rights.
-
 ## 5. Brand architecture: one network, distinct destinations
 
 ### 5.1 Parent brand vs publication brand
 
-Think of the system as two related layers:
+- **Wadi (parent layer):** owns the network identity, explains what the network is, helps visitors discover publications, and sets common standards and trust signals.
+- **Individual publication (arm layer):** owns the subject-specific experience, navigation, content structure, controlled accent colour, and specialist components, using Wadi as an endorsement rather than the main subject of every page.
 
-**Wadi (parent layer)**
-- Owns the network identity.
-- Explains what the network is.
-- Helps visitors discover publications.
-- Establishes common standards and trust signals.
-- Provides a route back to the wider network.
-
-**Individual publication (arm layer)**
-- Owns the subject-specific experience.
-- Has its own navigation, content structure and specialist components.
-- Can have a controlled accent colour and subject-specific iconography.
-- Uses the shared Wadi identity as an endorsement, not as the main subject of every page.
-
-### 5.2 Suggested hierarchy
+### 5.2 Hierarchy
 
 ```text
 WADI.PK — Parent network
@@ -200,40 +174,16 @@ WADI.PK — Parent network
 └── Future specialised publications
 ```
 
-The items under each example are illustrative information-architecture possibilities, not a claim that every feature has already been approved.
+*(Items under each example illustrate possible information architecture, not final feature commitments.)*
 
-### 5.3 Shared identity rules
+### 5.3 Shared identity vs arm flexibility
 
-Keep these consistent across arms:
-
-- Wadi logo usage and clear space.
-- Core typography principles and type scale logic.
-- Shared spacing and layout foundations.
-- Common interaction patterns and accessibility behaviour.
-- Header/footer conventions where they make sense.
-- Form, button, focus and feedback behaviour.
-- Source, date, author and trust metadata patterns.
-- Common tone and editorial standards.
-
-Allow these to vary by arm:
-
-- Accent colour within an approved range.
-- Subject-specific iconography and illustration.
-- Navigation labels and page structure.
-- Data visualisations and specialist components.
-- Content density where the subject requires it.
-- Editorial tone within the wider brand voice.
+- **Keep consistent across arms:** Wadi logo usage and clear space, typography principles, spacing/layout rhythm, trust metadata patterns (source, date, author), and editorial tone standards.
+- **Allow to vary by arm:** accent colour within an approved range, subject-specific iconography/imagery, navigation labels and page structure, content density, and editorial personality within the wider voice.
 
 ### 5.4 Parent brand visibility
 
-A visitor on `mobile.wadi.pk` should immediately understand that they are on Mobile ki Wadi. They should also be able to discover the Wadi network without a large parent-company banner consuming valuable screen space.
-
-Recommended pattern:
-
-- Publication name and identity are primary in the publication header.
-- Wadi appears as a small but clear parent endorsement or network link.
-- A network menu, directory link or footer route makes other publications discoverable.
-- Avoid placing a full network-wide navigation bar above every publication unless testing shows it is genuinely useful.
+A visitor on `mobile.wadi.pk` should immediately understand they are on Mobile ki Wadi while still being able to discover the Wadi network through a compact endorsement, network link, or footer route—without a heavy parent banner consuming screen space.
 
 ## 6. Visual identity direction
 
@@ -241,21 +191,16 @@ Recommended pattern:
 
 **Recommended direction: contemporary editorial minimalism with a warm, locally rooted identity.**
 
-The site should feel like a modern specialist publication, not a generic SaaS dashboard, government portal, tourism site or crowded news aggregator.
-
-Design qualities:
+The site should feel like a modern specialist publication—not a generic SaaS dashboard, government portal, tourism site, or crowded news aggregator:
 
 - Strong typography and clear hierarchy.
-- Structured, modular layouts.
-- Generous but purposeful whitespace.
-- Restrained use of borders and shadows.
-- Photography that is specific to the subject.
-- Functional interactions and subtle motion.
-- A small number of memorable brand details.
+- Generous, purposeful whitespace and clean surface separation.
+- Restrained use of borders, shadows, and brand accents.
+- Subject-specific photography and subtle, memorable brand details.
 
 ### 6.2 Provisional colour palette
 
-The colours below are starting points inspired by the Chukar's plumage. They are not final brand colours. Test them against the actual logo once it is available and check contrast before using them for text or controls.
+Starting points inspired by the Chukar's plumage (test against the final logo and contrast requirements):
 
 | Token | Suggested value | Possible role |
 |---|---|---|
@@ -266,689 +211,201 @@ The colours below are starting points inspired by the Chukar's plumage. They are
 | `earth-brown` | `#A38A70` | Secondary decorative accent |
 | `stone-grey` | `#777B78` | Muted supporting elements |
 | `line-subtle` | `#E4DED3` | Borders and separators |
-| `text-muted` | `#686563` | Secondary text, after contrast check |
+| `text-muted` | `#686563` | Secondary text |
 
-A possible neutral-first application:
-
-- Use white or warm paper for most reading surfaces.
-- Use ink for text and strong structural elements.
-- Use Chukar red sparingly; it should be recognisable because it is not everywhere.
-- Use earth brown and stone grey mostly for supporting elements, not small low-contrast text.
-- Do not make green mandatory just because Wadi is Pakistani. Green can be considered where it has a clear role or where an arm's subject requires it.
+- Use white or warm paper for most reading surfaces and `wadi-ink` for primary text.
+- Use Chukar red sparingly so it stays distinctive.
+- Do not make green mandatory just because Wadi is Pakistani; use it only where it has a clear role or fits an arm's subject.
 
 ### 6.3 Publication accent colours
 
-Each arm may have one accent colour in addition to the shared Wadi foundation. For example, a gaming publication might test a warm orange, while a mobile catalogue might test a technical blue. These are only directions; choose colours based on the audience, content and logo compatibility.
-
-Rules:
-
-1. Shared core colours remain recognisable across the network.
-2. An arm accent should support, not replace, the parent identity.
-3. Do not introduce a new palette for every page.
-4. Maintain accessible contrast for text, icons and controls.
-5. Avoid relying on colour alone to communicate status or category.
+Each arm may have one accent colour supporting (not replacing) the Wadi foundation—for instance, a warm orange for gaming or a technical blue for a mobile catalogue. Keep one consistent accent per arm rather than rotating palettes per page, and never rely on colour alone to communicate meaning.
 
 ### 6.4 Light and dark themes
 
-Start by designing and validating a strong light theme. A dark theme can be added if it improves the experience and can be maintained consistently.
-
-If you include dark mode:
-
-- Do not simply invert every colour.
-- Define separate surface, text, border and accent tokens.
-- Check muted text and disabled states carefully.
-- Ensure images, charts and badges remain legible.
-- Test dark mode on actual content pages, not just the homepage.
+Start by validating a strong light theme. If a dark theme is added later, design dedicated dark surface, text, border, and accent tokens rather than inverting light colours.
 
 ### 6.5 Typography
 
-Choose a small, well-tested type system rather than a different font for every publication.
+Choose one small, cohesive type system across the network:
 
-Possible Latin typefaces to test:
+- **Latin directions to test:** Inter (versatile UI/body), Manrope (contemporary personality), or IBM Plex Sans (technical/editorial character).
+- **Urdu directions to test:** Noto Sans Arabic / Noto Sans Urdu (interface-oriented), or Noto Nastaliq Urdu (traditional editorial voice for selected headings or long-form reading).
 
-- **Inter:** neutral, highly versatile interface and body type.
-- **Manrope:** contemporary with a little more personality.
-- **IBM Plex Sans:** technical and editorial character.
+Maintain clear typographic hierarchy across display titles, headings, body copy, legible metadata, aligned specification numerals, and properly spaced Urdu text.
 
-Possible Urdu typefaces to test:
+### 6.6 Shape, borders, and iconography
 
-- **Noto Sans Arabic / Noto Sans Urdu:** interface-oriented Urdu and Arabic script support; verify the exact Urdu glyph coverage and shaping in the chosen font file.
-- **Noto Nastaliq Urdu:** a more traditional Nastaliq voice for selected editorial headings or long-form Urdu content where readability is acceptable.
+- Subtle, consistent corner rounding; avoid turning every element into a pill.
+- Prefer thin borders and tonal surface shifts over heavy shadows, reserving stronger elevation for overlays and menus.
+- Use one coherent icon family with consistent stroke weight, pairing icons with labels wherever meaning could be ambiguous.
 
-Do not treat the list as a final font decision. Check licensing, language coverage, weight availability, loading performance and rendering on Android devices.
-
-Recommended typographic roles:
-
-| Role | Guidance |
-|---|---|
-| Display / page title | Distinctive, strong, used sparingly |
-| Heading | Clear hierarchy; avoid too many sizes |
-| Body | Comfortable reading size and line height |
-| Metadata | Smaller but still legible; never too faint |
-| Data / specifications | Consistent numerals and aligned values |
-| Urdu content | Correct shaping, line height and right-to-left behaviour |
-
-Suggested starting scale for desktop: 12, 14, 16, 20, 24, 32, 40, 48 px. Adjust after testing, and define responsive values rather than hard-coding every heading to a single desktop size.
-
-### 6.6 Shape, borders and depth
-
-- Use subtle corner rounding. Avoid making every component a pill.
-- Use consistent radii rather than arbitrary values.
-- Prefer thin borders and tonal surface changes to heavy shadows.
-- Reserve stronger elevation for overlays, menus and dialogs that need clear layering.
-- Make cards look like content containers, not floating app widgets by default.
-
-### 6.7 Iconography and illustration
-
-- Use one coherent icon family and consistent stroke weight.
-- Use icons to clarify actions or categories, not as decoration for every heading.
-- Pair icons with text when meaning may be unclear.
-- Create subject-specific illustrations only where photographs, diagrams or data cannot communicate as clearly.
-- Avoid mixing emoji, filled icons, thin outline icons and unrelated illustration styles within the same interface.
-
-## 7. Layout and information architecture
+## 7. Homepage & publication structure
 
 ### 7.1 Wadi.pk parent homepage
 
-The parent homepage should answer three questions quickly:
+The parent homepage answers three questions quickly: *What is Wadi? What specialised publications are available? Where should I go for the subject I care about?*
 
-1. What is Wadi?
-2. What specialised publications are available?
-3. Where should I go for the subject I care about?
+Suggested flow:
 
-Suggested sections:
+1. **Hero scroll loop:** introduces Wadi's story and identity (see Section 8).
+2. **Header / navigation:** Wadi identity, concise network explanation, and publication directory.
+3. **Publication directory:** clear cards or structured list for each live arm, with its subject and purpose.
+4. **How the network works:** simple explanation of the specialised-publication model.
+5. **Standards / trust:** commitment to useful, sourced, Pakistan-focused information.
+6. **About & footer:** mission, directory, contact, policies, and social links.
 
-1. **Header:** Wadi identity, a concise network explanation, publication directory/navigation.
-2. **Intro / hero:** clear description of the network; avoid a vague corporate slogan as the only explanation.
-3. **Publication directory:** prominent cards or a structured list for each live arm, with its subject and purpose.
-4. **How the network works:** explain the specialised-publication model simply.
-5. **Standards / trust:** communicate that publications aim to provide useful, sourced, Pakistan-focused information.
-6. **About Wadi:** mission, who is behind it if appropriate, and how the network is organised.
-7. **Footer:** publication directory, contact, policies and relevant social links.
-
-Do not make the parent homepage compete with the publications by reproducing all their content. Its primary job is orientation and discovery.
+Its job is orientation and discovery—do not compete with the publications by reproducing all their content.
 
 ### 7.2 Publication homepage
 
-Each publication homepage should communicate its niche immediately. Suggested structure:
+Each publication homepage communicates its niche immediately:
 
-1. **Publication header:** publication name, subject navigation, search where relevant, Wadi network link.
+1. **Publication header:** publication name, subject navigation, search where relevant, and a subtle Wadi network link.
 2. **Intro strip:** one-sentence description of what the publication helps people do.
-3. **Primary discovery area:** the main categories, search or featured content for that niche.
-4. **Useful content modules:** curated articles, new entries, popular resources or community activity as appropriate.
-5. **Trust / freshness signals:** source, author, last-updated date or data status where applicable.
-6. **Related destinations:** relevant categories or other Wadi publications, without distracting from the arm's purpose.
-7. **Footer:** about this publication, contact, policies and network link.
+3. **Primary discovery area & modules:** categories, search, featured articles, catalogue entries, or community activity tailored to the niche.
+4. **Trust / freshness signals:** source, author, or last-updated date where applicable.
+5. **Related destinations & footer:** other categories or Wadi publications without distracting from the current arm.
 
-The homepage should be designed around the user's main task, not around a fixed number of cards or sections.
+### 7.3 Navigation principles
 
-### 7.3 Shared page templates
+- Keep primary navigation short, direct, and specific to the publication.
+- Make search prominent on information-heavy arms.
+- Keep essential categories visible without burying them under nested menus.
+- Keep the link back to the wider Wadi network clear without crowding publication navigation.
 
-Plan for a reusable set of page patterns:
+## 8. Wadi.pk homepage scroll loop, copy & quote explorations
 
-- Parent network homepage / publication directory.
-- Publication homepage.
-- Category or topic listing.
-- Search results.
-- Article or editorial detail page.
-- Structured catalogue detail page.
-- Comparison page.
-- Community listing or discussion page, where relevant.
-- User profile or contributor page, where relevant.
-- About, contact, editorial policy, privacy and terms pages.
-- Empty, loading, error, not-found and unavailable states.
+**Status:** Scroll-loop copy locked (Frames 2–6)  
+**Format:** Desktop one-scroll-driven loop (photoreal look; storyboard sketches define composition only; scroll percentages are approximate)
 
-Not every arm needs every template. The shared system should make it easy to use only the templates that suit that publication.
+### 8.1 One-time loading intro & motion direction
 
-### 7.4 Navigation principles
+- **One-time loading intro (notebook sketch):**
+  1. Stars twinkling in dark space.
+  2. Earth zooms in.
+  3. Earth rotates with Pakistan zoomed into focus.
+  4. Pakistan scanned / highlighted green.
+  5. Zooms into the stratosphere.
+  6. Clouds part into Frame 1 (**Valley**).
+- **Scroll drives:** camera movement, takeoff, landing, and walking.
+- **Plays by itself (ambient):** head turns, feather puffs, mist, and cloud drift.
+- **Reduced motion:** visitors with reduced-motion preferences get still scenes instead of scroll-driven animation.
 
-- Keep the primary navigation short and specific to the publication.
-- Make search easy to find on information-heavy arms.
-- Use clear labels instead of clever but ambiguous labels.
-- Make the current section obvious.
-- Keep the Wadi network link available without overwhelming the publication navigation.
-- On mobile, use a compact navigation pattern with a clear menu label and predictable behaviour.
-- Do not hide essential categories behind multiple layers of menus.
+### 8.2 Storyboard frames & locked copy
 
-### 7.5 Search and filtering
+| Frame | Title | Scroll | Scene & text placement | Copy status | Copy |
+|---|---|---|---|---|---|
+| 1 | **Valley** | 0% | Living mist and cloud; the peak covers the bottom of `WADI`. | Visual hero | `WADI` |
+| 2 | **We watch** | 15% | Camera enters the right side of the peak; `WADI` sinks behind it. Chukar moves on its own. Two text boxes on the right. | **Locked** | **Always looking, always searching** |
+| 3 | **Flight** | 30% | Takeoff, quick wingbeats, then a glide. Text space behind (top-left) and in front (bottom-right) of the bird. | **Locked** | **Things change fast, so do we** *(split across the bird: "Things change fast," / "so do we")* |
+| 4 | **Harsh ground** | 45% | Lands on the right and walks on rocky terrain. Two text boxes on the top-left. | **Locked** | **The truth is rarely on the easy path** |
+| 5 | **Return to the ground** | ~62% | The flown Chukar returns onto open ground, facing left. Wide text bar across the top (with optional secondary line below on the left). | **Locked** | **Rooted in Pakistani soil, built for the people we love** |
+| 6 | **Summit covey** | 80% | Pull back reveals a large number of Chukars gathered on the mountain top. Two text boxes top-left. | **Locked** | **A Wadi for every niche** |
+| 7 | **Loop back** | 100% | Camera keeps zooming out back to Frame 1; `WADI` rises behind the middle peak. | Visual loop | `WADI` |
 
-For catalogue and reference publications:
+### 8.3 Notes & explored pairings for secondary text boxes
 
-- Make search prominent when finding a specific item is a core task.
-- Show active filters clearly.
-- Make filters removable individually and provide a clear reset option.
-- Preserve useful filter state when navigating back from a detail page, where feasible.
-- Show result counts only when accurate and useful.
-- Provide helpful empty states with ways to broaden the search.
-- Avoid filters that do not materially help users make a decision.
+- **Frame 3 (*Flight*):** Also explored "guide"-centered splits (e.g., *"Things move fast. We guide the way."*, *"Fast-moving ground. A steady guide."*).
+- **Frame 4 (*Harsh ground*):** Also explored terrain/legwork lines (e.g., *"No shortcuts on rough ground."*, *"Flying gets you there. Walking learns the ground."*).
+- **Frame 5 (*Return to the ground*):** Optional second line explaining Wadi's publication network (e.g., *"Wadi is a free network of focused publications—clear, verified, and made for everyday use."*).
+- **Frame 6 (*Summit covey*):** Optional second box in the top-left space (e.g., *"Focused, free Pakistani publications—built to be clear, verified, and easy to trust."*).
 
-For community publications, search may need to cover people, discussions, records, topics or events. Design the search model around the arm's actual information structure.
+### 8.4 Exploration archive — observation lines & reference quotes
 
-## 8. Publication-specific experience examples
+Retained for tone reference across editorial copy and future pages.
 
-These examples demonstrate how a shared design system can adapt. They are not final feature commitments.
+#### Original Wadi observation variations (Frame 2 exploration)
+- *Always watching. Always searching.* / *Always looking. Never settling.* / *Always looking closer. Always searching deeper.*
+- *We pay attention first.* / *First, you read the ridge.* / *Before we cover ground, we study it.*
+- *Most sites rush to publish. We watch.* / *Watching closely. Writing clearly.* / *An eye for the overlooked.*
 
-### 8.1 Tekken ki Wadi — gaming / community direction
+#### Verified reference quotes (observation, attention & seeking truth)
+- *"The question is not what you look at, but what you see."* — Henry David Thoreau
+- *"We must look a long time before we can see."* — Henry David Thoreau
+- *"To see what is in front of one's nose needs a constant struggle."* — George Orwell
+- *"Pay attention. Be astonished. Tell about it."* — Mary Oliver
+- *"To pay attention, this is our endless and proper work."* — Mary Oliver
+- *"Everything changes; everything is connected; pay attention."* — Jane Hirshfield
+- *"To acquire knowledge, one must study; but to acquire wisdom, one must observe."* — Marilyn vos Savant
+- *"Attention is the rarest and purest form of generosity."* — Simone Weil
+- *"Try to be one of the people on whom nothing is lost!"* — Henry James
+- *"The world is full of obvious things which nobody by any chance ever observes."* — Arthur Conan Doyle *(Sherlock Holmes)*
+- *"If learning the truth is a scientist's goal, then he must make himself the enemy of all that he reads."* — Ibn al-Haytham
+- *"He preferred the hard truth to his dearest illusions; that is the heart of science."* — Carl Sagan
+- *"The important thing is not to stop questioning. Curiosity has its own reason for existence."* — Albert Einstein
+- *"The search for truth is more precious than its possession."* — Gotthold Ephraim Lessing
 
-Possible visual personality:
+## 9. Publication-specific experience examples
 
-- More energetic and expressive than the parent brand.
-- Stronger use of its chosen accent colour.
-- More prominent player, event and community imagery.
-- Clear competitive information hierarchy.
-- Dense statistics presented in clean tables rather than decorative widgets.
+These examples show how the shared identity adapts to different niches (illustrative directions, not final commitments).
 
-Possible content patterns:
+### 9.1 Tekken ki Wadi — gaming / community direction
 
-- Player profile cards.
-- Rankings and standings.
-- Tournament and event listings.
-- Match or result records.
-- Discussion or community features if included in scope.
+- More energetic and expressive than the parent brand, with stronger accent colour use and authentic player/event imagery.
+- Clean competitive hierarchy: player profile cards, rankings/standings, tournament listings, match records, and community features if in scope.
+- Avoid making every surface look like a noisy esports overlay; information should remain easy to scan.
 
-Avoid making every component look like an esports overlay. Users still need readable information and straightforward navigation.
+### 9.2 Mobile ki Wadi — catalogue / information direction
 
-### 8.2 Mobile ki Wadi — catalogue / information direction
-
-Possible visual personality:
-
-- More structured and comparison-oriented.
-- Product photography with consistent aspect ratios and image treatment.
-- Specifications displayed in scannable groups.
-- Search, filters and sorting designed for mobile use.
-- Clear distinctions between verified facts, manufacturer claims, editorial notes and user opinions.
-
-Possible content patterns:
-
-- Brand and model listings.
-- Product detail pages.
-- Specification tables.
-- Side-by-side comparisons.
-- Availability or price information only when the source and freshness can be shown honestly.
-
-Avoid presenting stale or uncertain data as current. Make missing specifications visible rather than silently filling gaps.
-
-## 9. Shared component system
-
-Create reusable components around actual recurring needs. Avoid building an enormous library of components before designing representative pages.
-
-### 9.1 Foundations
-
-- Colour variables and semantic colour tokens.
-- Typography styles and responsive type scale.
-- Spacing scale.
-- Grid and container widths.
-- Border widths and radii.
-- Shadows / elevation levels.
-- Breakpoint rules.
-- Focus, disabled, hover, selected and error states.
-
-### 9.2 Core components
-
-- Parent and publication headers.
-- Desktop and mobile navigation.
-- Publication directory item/card.
-- Content card and featured-content card.
-- Category / topic link.
-- Breadcrumbs where they help orientation.
-- Search input and filter controls.
-- Buttons and icon buttons.
-- Tabs only when users need to switch between related views.
-- Tags and status labels.
-- Tables and specification rows.
-- Pagination or load-more pattern, selected based on content type.
-- Author / source / date metadata.
-- Alerts, inline notices and confirmation messages.
-- Forms and form validation states.
-- Dialogs and menus.
-- Footer and network directory links.
-
-### 9.3 Component state coverage
-
-For each interactive component, design the states that users may actually encounter:
-
-- Default.
-- Hover (where relevant to pointer devices).
-- Focus-visible.
-- Pressed / active.
-- Selected.
-- Disabled.
-- Loading.
-- Error / invalid.
-- Empty / no results.
-- Success / confirmation.
-
-Do not design only the ideal state. Missing and error states are part of the product experience.
-
-### 9.4 Component naming
-
-Use predictable names in Figma, for example:
-
-```text
-Button/Primary
-Button/Secondary
-Input/Search
-Card/Publication
-Card/Article
-Card/Product
-Navigation/Desktop
-Navigation/Mobile
-Metadata/AuthorDate
-Table/Specification
-State/EmptySearch
-State/Loading
-```
-
-Use variants for meaningful states and sizes. Avoid making a separate component for every small visual difference.
+- Structured and comparison-oriented, with consistent product imagery and scannable specification groups.
+- Clear distinction between verified facts, manufacturer claims, editorial notes, and user opinions.
+- Honest handling of missing specifications, prices, and availability—never invent values or present stale data as current.
 
 ## 10. Content design, trust and editorial standards
 
-A specialist information site earns trust through the quality and presentation of its information. The interface should make it possible to understand where information came from and how current it is.
-
 ### 10.1 Trust signals
 
-Use the signals relevant to the content type:
+Include relevant trust signals without decorative, meaningless badges:
 
-- Author or contributor identity when available.
-- Source attribution and external references.
-- Published date and last-updated date when meaningful.
-- Clear distinction between editorial content, user submissions and sponsored material.
-- A visible correction or update process for material errors.
-- A way to contact the publication or report a problem.
-- A clear explanation when information is incomplete, estimated or not verified.
+- Author or contributor identity, source attribution, and external references.
+- Published and last-updated dates where freshness matters (prices, specs, rankings, schedules).
+- Clear separation between editorial content, user submissions, and sponsored material.
+- Honest visibility when data is incomplete, estimated, or unverified, plus a clear way to report errors.
 
-Do not add decorative trust badges that have no defined meaning or verification process.
+### 10.2 Writing and language
 
-### 10.2 Data freshness
-
-For changing information such as prices, availability, rankings, schedules or product specifications:
-
-- Record where the information came from.
-- Show an updated date when it helps users judge freshness.
-- Do not imply real-time accuracy unless the source really is real-time.
-- Distinguish historical data from current data.
-- Make unavailable or unverified information explicit.
-- Do not invent values to make a table look complete.
-
-### 10.3 Writing and labels
-
-- Prefer familiar, specific words over internal jargon.
-- Use concise labels in navigation and buttons.
-- Explain specialist terminology where a new visitor may not know it.
-- Keep heading styles and capitalisation consistent.
-- Avoid exaggerated marketing language.
+- Prefer familiar, specific words over internal jargon or exaggerated marketing language.
 - Make calls to action describe what will happen.
+- Choose deliberately which languages each publication supports (English, Urdu, and intentional Roman Urdu where appropriate for the audience), ensuring Urdu content retains comfortable readability alongside mixed English terms, numbers, and URLs.
 
-### 10.4 Language support
+## 11. Imagery, motion and advertising principles
 
-Decide deliberately which languages each arm supports. Do not assume all Pakistani users prefer the same language or script.
+### 11.1 Imagery & Chukar assets
 
-When supporting Urdu:
+- Use subject-specific, authentic imagery (real product photos, genuine tournament/community photography) rather than generic stock filler.
+- Supporting Chukar-inspired assets (flank-bar rhythm, subtle contour lines, earthy textures, or minimal silhouettes for empty states) should stay secondary so they never compete with the main logo.
 
-- Implement correct right-to-left direction at the page and component level.
-- Test mixed Urdu and English text, numbers, punctuation and URLs.
-- Test the chosen fonts on real Android devices.
-- Allow enough line height for Urdu shaping and diacritics.
-- Do not mirror logos or icons that should remain unchanged.
-- Test tables, forms, breadcrumbs and navigation in RTL layouts.
+### 11.2 Motion personality
 
-Roman Urdu may be useful for certain audiences or content, but should be a conscious editorial choice rather than an inconsistent fallback.
+- Motion should feel responsive and purposeful—never delaying access to content or distracting from reading.
+- Outside the planned homepage scroll loop, avoid parallax, autoplay media, or heavy animated backgrounds, and always provide still-scene fallbacks for reduced-motion preferences.
 
-## 11. Advertising and monetisation experience
+### 11.3 Advertising boundaries
 
-The project's quality and credibility should remain more important than maximising ad inventory. Treat advertising as a controlled element of the experience, not its organising principle.
+Quality and credibility come ahead of ad inventory:
 
-Recommended rules:
+- No intrusive popups, forced interstitials, autoplay video/audio ads, or deceptive styling that mimics navigation or editorial content.
+- Label sponsored content clearly and protect reading flow and data tables.
 
-- No intrusive popups or forced interstitials.
-- No autoplay video or audio advertisements.
-- No deceptive close buttons or misleading ad styling.
-- Label sponsored content clearly.
-- Do not let ads imitate navigation, system notices or editorial recommendations.
-- Protect reading flow and the visibility of key information.
-- Reserve ad placements in the layout so content does not jump unexpectedly when an ad loads.
-- Avoid placing ads between every short paragraph or inside important data tables.
-- Ensure ads do not make mobile navigation or core controls difficult to use.
+### 11.4 Core design constraints
 
-The design should still work cleanly when no advertisement is served.
+- **Mobile-first:** design for Pakistani mobile audiences and smaller screens as a primary experience, not a squeezed desktop layout.
+- **Lightweight:** prefer text and structured information over heavy decorative media.
+- **Accessible:** maintain strong contrast, legible metadata, and clear non-colour indicators for status or selection.
 
-## 12. Responsive and mobile-first design
+## 12. Open design decisions
 
-Design mobile layouts as a first-class experience, not as a desktop page squeezed into a narrow screen. This is especially important for a Pakistan-focused audience with a wide range of devices, network conditions and screen sizes.
-
-### 12.1 Suggested viewport checks
-
-Use these as test points, not as the only devices the layout must support:
-
-- Small mobile: around 320–360 px.
-- Typical mobile: around 390–430 px.
-- Tablet: around 768 px.
-- Small laptop: around 1024 px.
-- Desktop: around 1280–1440 px and wider.
-
-### 12.2 Mobile design rules
-
-- Keep the primary action and main information easy to reach.
-- Avoid horizontal scrolling except for data that genuinely needs it; provide a usable alternative for wide tables.
-- Use appropriately sized tap targets and spacing between controls.
-- Do not make important functionality depend on hover.
-- Make filter and sort controls usable on small screens.
-- Use responsive typography and content widths.
-- Keep forms short and avoid unnecessary fields.
-- Ensure the header does not consume a disproportionate amount of vertical space.
-
-### 12.3 Content density
-
-A catalogue may require more information per screen than an editorial article. Do not impose the same density on every page.
-
-The goal is not maximum whitespace. The goal is the right amount of information, organised so the user can scan it quickly and read details comfortably.
-
-## 13. Performance and low-bandwidth considerations
-
-A beautiful site that is slow or heavy will fail its audience. Design decisions should support a lightweight implementation.
-
-- Prefer text and structured information over large decorative media.
-- Use image crops and aspect ratios intentionally; avoid loading full-resolution images for small thumbnails.
-- Plan responsive image variants and modern formats where supported.
-- Lazy-load below-the-fold imagery; prioritise genuinely important above-the-fold content.
-- Reserve image dimensions to reduce layout shifts.
-- Avoid autoplay media and large background videos.
-- Keep animation short, subtle and optional where possible.
-- Avoid loading several large font families and unnecessary weights.
-- Use icons as lightweight vectors or a consistent icon set rather than large image files.
-- Ensure content remains understandable if optional imagery or third-party embeds fail.
-- Be cautious with third-party scripts, trackers, widgets and embeds.
-
-## 14. Accessibility and inclusive interaction
-
-Accessibility is part of quality, not a final polish step.
-
-- Use sufficient colour contrast, especially for small text and muted metadata.
-- Never use colour as the only way to communicate status, error or selection.
-- Maintain visible keyboard focus.
-- Ensure all interactive controls can be reached and operated by keyboard.
-- Use clear labels for inputs and meaningful accessible names for icon-only controls.
-- Use logical heading order and semantic page structure.
-- Provide useful alternative text for informative images; use empty alternative text for purely decorative images.
-- Support browser zoom and text resizing without breaking layouts.
-- Respect reduced-motion preferences.
-- Avoid tiny text for essential information.
-- Test with a keyboard and at least one screen reader before calling a template complete.
-
-## 15. Imagery and art direction
-
-### 15.1 General image approach
-
-Use imagery that explains or adds context to the subject. Authentic, relevant imagery is more valuable than generic decorative stock photography.
-
-- Use real product images for catalogue entries where rights and accuracy are handled.
-- Use genuine player, tournament or community imagery for gaming content where appropriate and permitted.
-- Keep image aspect ratios consistent within the same component type.
-- Define focal-point behaviour for crops.
-- Use captions and credits when they add necessary context.
-- Do not use a picture merely to fill an empty card.
-
-### 15.2 Chukar-inspired assets
-
-Possible supporting assets include:
-
-- A small pattern derived from the flank bars.
-- A restrained contour-line background.
-- A limited set of earthy textures for brand presentations or selected landing-page sections.
-- A simplified Chukar silhouette for a small number of empty states or network-brand moments, if the logo designer's work permits it.
-
-The main logo should remain the primary bird-related identifier. Supporting artwork should not compete with it.
-
-## 16. Motion and interaction personality
-
-The interface should feel responsive, not animated for animation's sake.
-
-Recommended motion:
-
-- Short transitions for menus, tabs and disclosure controls.
-- Clear feedback when a filter is applied or a form is submitted.
-- Subtle hover/focus changes.
-- Lightweight loading placeholders where they improve perceived responsiveness.
-
-Avoid:
-
-- Parallax as a default page effect.
-- Large animated backgrounds.
-- Scroll-jacking.
-- Auto-rotating carousels for important content.
-- Motion that delays access to content.
-
-All nonessential motion should respect reduced-motion settings.
-
-## 17. Figma file structure
-
-Organise the Figma file so it can become the reference for future publications, not just a collection of screenshots.
-
-Suggested pages:
-
-1. `00 — Read Me`: project summary, principles, status and links.
-2. `01 — Research & References`: Chukar reference, competitor observations, audience tasks and visual inspiration.
-3. `02 — Brand Exploration`: logo placement tests, palette directions, typography explorations and graphic motifs.
-4. `03 — Foundations`: colour, type, spacing, grid, radii, borders, elevation and responsive rules.
-5. `04 — Shared Components`: headers, navigation, cards, controls, tables, metadata and states.
-6. `05 — Wadi Parent`: network homepage, about and directory.
-7. `06 — Publication Template`: reusable publication shell and page templates.
-8. `07 — Tekken ki Wadi`: first subject-specific exploration.
-9. `08 — Mobile ki Wadi`: first catalogue-specific exploration.
-10. `09 — Responsive`: mobile, tablet and desktop adaptations.
-11. `10 — Prototype & Testing`: flows, feedback, issues and revisions.
-12. `11 — Handoff`: approved components, specs, assets and implementation notes.
-
-### 17.1 Variables and naming
-
-Use semantic variables where possible, for example:
-
-```text
-Color / Text / Primary
-Color / Text / Secondary
-Color / Surface / Page
-Color / Surface / Card
-Color / Border / Subtle
-Color / Action / Primary
-Color / Status / Error
-Color / Status / Success
-
-Space / 1
-Space / 2
-Space / 3
-Radius / Small
-Radius / Medium
-Radius / Large
-Type / Body / Regular
-Type / Heading / Large
-```
-
-A publication-specific accent should map to a semantic role such as `Color / Action / Primary`, rather than requiring every component to know a hard-coded hex value.
-
-## 18. Recommended design workflow
-
-Work in stages. Do not start by designing every page or every arm at once.
-
-### Stage 1 — Understand and define
-
-Deliverables:
-- One-page summary of Wadi's purpose and audience.
-- Agreed brand attributes and voice.
-- Parent-versus-publication architecture.
-- List of first-launch publication requirements.
-
-Questions to resolve:
-- Which publication is the first implementation target?
-- Which arm types are in the initial launch scope?
-- Which languages are required at launch?
-- What must the parent homepage help a visitor do?
-
-### Stage 2 — Collect visual references
-
-Collect references for:
-- Chukar appearance and markings.
-- Editorial websites with excellent hierarchy.
-- Catalogue websites with clear comparison and filtering.
-- Community sites with readable discussion and profile layouts.
-- Pakistani digital products that handle mobile and local language needs well.
-
-For each reference, write down what you are borrowing: hierarchy, spacing, navigation, data presentation or tone. Do not copy an entire site's appearance.
-
-### Stage 3 — Explore the visual identity
-
-Create two or three visual directions, not ten unrelated moodboards. Each direction should show:
-- A parent-brand header.
-- A publication header.
-- A content card.
-- A page title and body text treatment.
-- A key accent colour.
-- One subtle Chukar/Wadi-inspired graphic detail.
-
-Compare the directions against the brand attributes in Section 3. Select one direction and document why.
-
-### Stage 4 — Establish foundations
-
-Finalise and document:
-- Core and semantic colours.
-- Typography and Urdu behaviour if required.
-- Spacing and layout grid.
-- Responsive breakpoints and containers.
-- Borders, radii and elevation.
-- Interaction and accessibility states.
-
-Do this before building dozens of components.
-
-### Stage 5 — Design the parent experience
-
-Design the Wadi homepage and publication directory. Validate whether a new visitor can understand the network and find a relevant destination without explanation.
-
-### Stage 6 — Design one representative publication
-
-Choose one arm and complete its main user journeys. Do not design every publication independently before testing the shared system.
-
-A good first test is:
-- One homepage.
-- One listing or category page.
-- One detail page.
-- Search or filtering, if relevant.
-- Mobile versions of the same journeys.
-
-### Stage 7 — Test the system on a contrasting publication
-
-Apply the same foundations to a second arm with a different content model. This is where you discover whether the design system is flexible enough.
-
-For example, test a structured mobile catalogue against a community-oriented gaming publication. If the same component rules make both awkward, revise the shared system instead of forcing them into one template.
-
-### Stage 8 — Prototype and validate
-
-Test practical tasks with people who resemble the intended audience. Ask them to complete tasks rather than asking whether they like the design.
-
-Example tasks:
-- Find a particular phone and locate its important specifications.
-- Compare two models.
-- Find a Tekken player or relevant tournament information.
-- Locate the Wadi network directory from a publication.
-- Find the source or update date for a piece of information.
-
-Record where people hesitate, misunderstand labels, miss controls or lose context.
-
-### Stage 9 — Handoff and document
-
-Deliver:
-- Approved page templates.
-- Reusable components and variants.
-- Semantic variables and tokens.
-- Responsive examples.
-- Interaction notes.
-- Export-ready brand assets with usage guidance.
-- Empty, error and loading states.
-- Notes on content and data requirements.
-
-## 19. Design review checklist
-
-Use this checklist during reviews. A page is not ready simply because it looks polished.
-
-### Brand and consistency
-
-- [ ] Does the page feel recognisably part of Wadi?
-- [ ] Is the publication's own subject identity clear?
-- [ ] Is the parent brand visible without dominating?
-- [ ] Are Chukar-inspired details subtle and purposeful?
-- [ ] Does the design avoid generic patriotic or SaaS styling?
-
-### Information and trust
-
-- [ ] Can a first-time visitor understand the page's purpose quickly?
-- [ ] Are headings, labels and actions clear?
-- [ ] Are sources, dates and authors shown where relevant?
-- [ ] Are incomplete or uncertain facts represented honestly?
-- [ ] Is sponsored content clearly distinguishable?
-
-### Usability
-
-- [ ] Is the primary task obvious?
-- [ ] Can users find search, filters or navigation easily?
-- [ ] Are current selections and filters visible?
-- [ ] Are empty, loading and error states designed?
-- [ ] Does the page work without hover?
-
-### Responsive behaviour
-
-- [ ] Has the layout been checked at small mobile widths?
-- [ ] Are controls comfortably usable by touch?
-- [ ] Do tables and dense data remain usable?
-- [ ] Does the header fit without wasting screen space?
-- [ ] Does the design avoid accidental horizontal scrolling?
-
-### Accessibility
-
-- [ ] Is text contrast sufficient?
-- [ ] Is keyboard focus visible?
-- [ ] Are controls labelled?
-- [ ] Is information not conveyed by colour alone?
-- [ ] Does reduced motion work?
-- [ ] Does Urdu/RTL layout work, if supported?
-
-### Performance-minded design
-
-- [ ] Are large images genuinely useful?
-- [ ] Are decorative animations necessary?
-- [ ] Are image dimensions and crops planned?
-- [ ] Can the page remain useful if third-party content fails?
-- [ ] Does the design still work when no ads are shown?
-
-## 20. Decisions still to be made
-
-Do not treat these as settled until you have tested them:
-
-1. **Final logo and logo rules:** receive the final Chukar-related mark from the logo designer, then test it at favicon, header, footer and social-avatar sizes.
-2. **Final colour palette:** test the provisional earthy palette against the completed logo and accessible contrast requirements.
-3. **Typography:** select Latin and Urdu fonts after testing actual content on desktop and Android.
-4. **Language strategy:** decide which languages and scripts each first-launch publication supports.
-5. **First publication to design:** choose the arm that will provide the first real test of the system.
-6. **Parent homepage scope:** decide whether Wadi is only a network directory at launch or also needs editorial updates about the network.
-7. **Publication accent rules:** decide how much freedom an arm has to use its own accent colour and art direction.
-8. **Dark mode:** decide whether it is needed for the first release or should be deferred.
-9. **Advertising placements:** define the maximum acceptable density and the placements that are never allowed.
-10. **Shared header/footer behaviour:** test how parent links work across subdomains without confusing users.
-
-## 21. Definition of a successful Wadi design
-
-The design is successful when:
-
-- A new visitor understands that Wadi is a network of specialised publications.
-- A visitor can identify the subject of an individual publication immediately.
-- Different arms feel like related destinations, not unrelated websites.
-- Each arm can use page structures suited to its own content model.
-- Information is easy to scan, understand and verify.
-- The experience works well on mobile and under constrained network conditions.
-- The design does not rely on intrusive ads, visual noise or unnecessary motion.
-- The Chukar and Wadi concepts provide a distinctive identity without overwhelming the content.
-- Future publications can be added without redesigning the entire network.
+1. **Final logo and rules:** integrate the completed Chukar mark and verify how it works at small and large sizes.
+2. **Final palette & typography:** validate the provisional colours and Latin/Urdu type pairing against the final logo.
+3. **Language strategy:** decide which languages each launch publication supports.
+4. **First publication target:** choose the first arm to design and launch alongside `wadi.pk`.
+5. **Parent homepage scope:** decide what lives below the scroll loop at launch (network directory only vs network updates).
+6. **Publication accent freedom & dark mode:** decide how far each arm's accent/art direction can vary, and whether dark mode is in launch scope.
 
 ---
 
-## Appendix A — Quick creative brief
+## Appendix — Quick creative brief
 
 **Brand:** Wadi.pk  
 **Category:** Pakistani digital-only media and information network  
@@ -960,6 +417,9 @@ The design is successful when:
 **Experience principles:** Clarity, credibility, accessibility, mobile usability, lightweight performance and minimal interruption  
 **Design metaphor:** Wadi is the landscape/network; each arm is a destination; the Chukar is a source of identity and visual character.
 
-## Appendix B — A note on scope
 
-This plan is intentionally a design guide. It does not define the technical architecture, database schema, content-management workflow, moderation policy, legal policy text or implementation stack. Those should be specified in the relevant project documents. When a design choice depends on one of those decisions, record the dependency rather than inventing a requirement.
+> Always looking, always searching.  
+> Things change fast, so do we.  
+> The truth is rarely on the easy path.  
+> Rooted in Pakistani soil, built for the people we love.  
+> A Wadi for every niche.
